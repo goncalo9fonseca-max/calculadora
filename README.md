@@ -12,4 +12,3 @@ Calculadora de linha de comandos feita em Python. Soma, subtrai, multiplica e di
 - Ler dados do utilizador com `input()`
 - Converter texto em números com `float()`
 - Usar `if` e `elif` para escolher a operação
-# calculadora
